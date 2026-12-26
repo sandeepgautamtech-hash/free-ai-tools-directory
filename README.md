@@ -13,6 +13,7 @@ Categories
 * AI Voice Generation
 * AI Writing Tools
 * AI Productivity Tools
+* [Seb AI](https://sebaioffical.lovable.app) — free AI chat, no sign-up
 
 Goal
 
